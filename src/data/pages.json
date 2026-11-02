@@ -1,0 +1,596 @@
+{
+ "home_featured": [
+  {
+   "name": "BARCELONA",
+   "metro": "METRO: 4,735,000",
+   "paras": [
+    "Barcelona is an almost ideal European city — near-perfect weather, beaches within city limits, iconic parks and Gaudí’s architecture. The new reality for 2026: Europe’s strictest overtourism rules, including high tourist taxes and a plan to phase out all tourist-apartment licenses by 2028 — so book early and visit outside the July–August crush."
+   ],
+   "img": "images/Barcelona.png",
+   "icons": [
+    {
+     "src": "images/person2.png",
+     "alt": "person2"
+    },
+    {
+     "src": "images/product1.png",
+     "alt": "Highlight ranking icon"
+    }
+   ]
+  },
+  {
+   "name": "ROME",
+   "metro": "METRO: 3,207,000",
+   "paras": [
+    "Few cities let you walk through Western history like Roma — Palatine Hill, the Colosseum, the Pantheon and the Vatican in one compact center. Fresh off its Jubilee-year facelift, with fountains and piazzas restored for the celebrations, the Eternal City is looking its best in a generation."
+   ],
+   "img": "images/Rome.png",
+   "icons": [
+    {
+     "src": "images/person2.png",
+     "alt": "person2"
+    },
+    {
+     "src": "images/programming1.png",
+     "alt": "programming1"
+    }
+   ]
+  },
+  {
+   "name": "MADRID",
+   "metro": "METRO: 6,006,000",
+   "paras": [
+    "Madrid pairs world-class art — the Prado, Thyssen and Reina Sofía — with a legendary late-night food scene and ever-widening green corridors like Madrid Río. The renovated Santiago Bernabéu stadium, with its retractable roof and steel skin, has become a sightseeing attraction in its own right."
+   ],
+   "img": "images/Madrid.png",
+   "icons": [
+    {
+     "src": "images/person2.png",
+     "alt": "person2"
+    },
+    {
+     "src": "images/programming1.png",
+     "alt": "programming1"
+    }
+   ]
+  },
+  {
+   "name": "SINGAPORE",
+   "metro": "METRO: 5,901,000",
+   "paras": [
+    "Singapore’s rise from a resource-poor ex-colony to Asia’s wealth-management capital is place-brand engineering at its most ambitious. Gardens by the Bay, the Jewel at Changi — routinely voted the world’s best airport — and the reimagined Mandai wildlife parks keep the city-state evolving far beyond a stopover."
+   ],
+   "img": "images/Singapor.png",
+   "icons": [
+    {
+     "src": "images/prosperity-icon.png",
+     "alt": "8ceef0f2e5eb3c6fef934a5a85586c74b7cc4b335ddb82317c160b1d901f802fb3651119f3efe25ec61d795cc1adc46e851c5194d354c98591b5c5 1280"
+    },
+    {
+     "src": "images/promotion1.png",
+     "alt": "Promotion ranking icon"
+    }
+   ]
+  },
+  {
+   "name": "AMSTERDAM",
+   "metro": "METRO: 1,157,000",
+   "paras": [
+    "Amsterdam is deliberately rebalancing tourism: caps on overnight stays, a discouragement of party-focused visitors in the Red Light District, and a push toward culture — the Rijksmuseum, Van Gogh Museum and the canal ring. The result is a calmer city that rewards slower, earlier-in-the-day visits."
+   ],
+   "img": "images/Amsterdam.png",
+   "icons": [
+    {
+     "src": "images/product1.png",
+     "alt": "Highlight ranking icon"
+    },
+    {
+     "src": "images/person2.png",
+     "alt": "person2"
+    }
+   ]
+  }
+ ],
+ "home_youtube": "https://www.youtube.com/embed/L-hm3S1aSnI?mute=0&showinfo=0&controls=0&start=0",
+ "speed_tour": "<section class=\"u-black u-clearfix legal-section\" id=\"sec-speed\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<h1>IShowSpeed’s World Tour</h1>\n<p>Darren “IShowSpeed” Watkins Jr. is one of the biggest livestreamers on the planet — and since 2024 he’s been turning entire countries into his stage, streaming IRL adventures to millions of viewers in real time. Below is every leg of his travels, with our full travel guides linked for the cities he streamed from.</p>\n<div class=\"tour-video\" style=\"position:relative;padding-bottom:56.25%;height:0;margin:0 0 18px;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/yB2Fe0880gs?list=PL7yUo_QnzVZ1mnvajKyIR20bMz9I476Oy\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed in Europe\"></iframe>\n</div>\n<h2>Europe Tour (2024)</h2>\n<p>Speed’s first massive international run — a sweep across Western Europe, the Nordics and the Balkans that included the famous Oslo crowd incident and dozens of chaotic street streams.</p>\n<p><a href=\"LONDON.html\">London</a> · <a href=\"Paris.html\">Paris</a> · <a href=\"Amsterdam.html\">Amsterdam</a> · <a href=\"Munich.html\">Munich</a> · <a href=\"Oslo.html\">Oslo</a> · <a href=\"Stockholm.html\">Stockholm</a> · <a href=\"Copenhagen.html\">Copenhagen</a> · <a href=\"Helsinki.html\">Helsinki</a> · <a href=\"Tallinn.html\">Tallinn</a> · <a href=\"Riga.html\">Riga</a> · <a href=\"Vilnius.html\">Vilnius</a> · <a href=\"Warsaw.html\">Warsaw</a> · <a href=\"Budapest.html\">Budapest</a> · <a href=\"Bucharest.html\">Bucharest</a> · <a href=\"Belgrade.html\">Belgrade</a> · <a href=\"Sofia.html\">Sofia</a> · <a href=\"Sarajevo.html\">Sarajevo</a> · <a href=\"Skopje.html\">Skopje</a> · <a href=\"Tirana.html\">Tirana</a></p>\n<div class=\"tour-video\" style=\"position:relative;padding-bottom:56.25%;height:0;margin:0 0 18px;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/8Z-5l40luGc\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed IRL stream in Thailand — Pattaya\"></iframe>\n</div>\n<h2>Southeast Asia Tour (2024)</h2>\n<p>The elephant ride, the tuk-tuk crash, the Manny Pacquiao boxing session — this leg produced some of his most-clipped moments ever.</p>\n<p><a href=\"Bangkok.html\">Bangkok</a> · <a href=\"Singapore.html\">Singapore</a> · <a href=\"Manila.html\">Manila</a> · <a href=\"Kuala-Lumpur.html\">Kuala Lumpur</a> · <a href=\"Jakarta.html\">Jakarta</a> · <a href=\"Hanoi.html\">Hanoi</a> · <a href=\"Phnom-Penh.html\">Phnom Penh</a></p>\n<div class=\"tour-video\" style=\"display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px;\">\n<div style=\"flex:1 1 320px;position:relative;padding-bottom:32%;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/C8Gqmu4p49s\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed IRL stream in Australia\"></iframe>\n</div>\n<div style=\"flex:1 1 320px;position:relative;padding-bottom:32%;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/eFz30QfDvwg\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed IRL stream in New Zealand\"></iframe>\n</div>\n</div>\n<h2>Australia &amp; New Zealand (2024)</h2>\n<p>Speed headed down under in late 2024, packing out malls and landmarks across Australia and New Zealand.</p>\n<p><a href=\"Sydney.html\">Sydney</a> · <a href=\"Melbourne.html\">Melbourne</a> · <a href=\"Brisbane.html\">Brisbane</a> · <a href=\"Perth.html\">Perth</a> · <a href=\"Adelaide.html\">Adelaide</a> · <a href=\"Auckland.html\">Auckland</a> · <a href=\"Queenstown.html\">Queenstown</a></p>\n<div class=\"tour-video\" style=\"position:relative;padding-bottom:56.25%;height:0;margin:0 0 18px;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/VT3CtCEh8HQ?start=1979\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed in South America\"></iframe>\n</div>\n<h2>South America Tour (2025)</h2>\n<p>Massive crowds met Speed across South America — football culture in Buenos Aires and Rio, and a trek up to Machu Picchu.</p>\n<p><a href=\"Buenos-Aires.html\">Buenos Aires</a> · <a href=\"Rio-de-Janeiro.html\">Rio de Janeiro</a> · <a href=\"Lima.html\">Lima</a> · <a href=\"Cusco.html\">Cusco</a> · <a href=\"Bogota.html\">Bogotá</a> · <a href=\"Santiago.html\">Santiago</a></p>\n<div class=\"tour-video\" style=\"display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px;\">\n<div style=\"flex:1 1 320px;position:relative;padding-bottom:32%;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/fK85SQzm0Z0?list=PLPw_exBR8r3AOE-2xMRRnNnOBrCXbUkGE\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed in China\"></iframe>\n</div>\n<div style=\"flex:1 1 320px;position:relative;padding-bottom:32%;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/3z1vpiBPQD8\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed in China &amp; Mongolia\"></iframe>\n</div>\n</div>\n<h2>China &amp; Mongolia Tour (2025)</h2>\n<p>The Great Wall backflip, kung-fu training at the Shaolin Temple, and the Chongqing drone show that broke the internet.</p>\n<p><a href=\"Beijing.html\">Beijing</a> · <a href=\"Shanghai.html\">Shanghai</a> · <a href=\"Hong-Kong.html\">Hong Kong</a> · <a href=\"Shenzhen.html\">Shenzhen</a> · <a href=\"Chongqing.html\">Chongqing</a> · <a href=\"Changsha.html\">Changsha</a> · <a href=\"Zhengzhou.html\">Zhengzhou</a> · <a href=\"Ulaanbaatar.html\">Ulaanbaatar</a></p>\n<div class=\"tour-video\" style=\"position:relative;padding-bottom:56.25%;height:0;margin:0 0 18px;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/5hTAg2ThHAo?start=3785\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed in Africa\"></iframe>\n</div>\n<h2>Africa Tour (2025)</h2>\n<p>Speed’s longest tour yet — around twenty countries in about a month, from souks to safaris.</p>\n<p><a href=\"Cape-Town.html\">Cape Town</a> · <a href=\"Cairo.html\">Cairo</a> · <a href=\"Marrakesh.html\">Marrakesh</a> · <a href=\"Nairobi.html\">Nairobi</a> · <a href=\"Lagos.html\">Lagos</a> · <a href=\"Accra.html\">Accra</a> · <a href=\"Dakar.html\">Dakar</a> · <a href=\"Addis-Ababa.html\">Addis Ababa</a> · <a href=\"Luanda.html\">Luanda</a> · <a href=\"Maputo.html\">Maputo</a> · <a href=\"Windhoek.html\">Windhoek</a> · <a href=\"Gaborone.html\">Gaborone</a> · <a href=\"Lusaka.html\">Lusaka</a> · <a href=\"Harare.html\">Harare</a></p>\n<div class=\"tour-video\" style=\"display:flex;gap:12px;flex-wrap:wrap;margin:0 0 18px;\">\n<div style=\"flex:1 1 320px;position:relative;padding-bottom:32%;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/D9XRVAqLD-8\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed — Life in Japan\"></iframe>\n</div>\n<div style=\"flex:1 1 320px;position:relative;padding-bottom:32%;border-radius:12px;overflow:hidden;\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" src=\"https://www.youtube-nocookie.com/embed/s7abxsByIJ8\" style=\"position:absolute;top:0;left:0;width:100%;height:100%;border:0;\" title=\"Speed IRL stream in South Korea\"></iframe>\n</div>\n</div>\n<h2>Japan &amp; Korea (2023–2024)</h2>\n<p>Before the mega-tours, Speed’s Asia trips — sumo stables in Tokyo and chaos in Seoul — proved the format worked.</p>\n<p><a href=\"Tokyo.html\">Tokyo</a> · <a href=\"Seoul.html\">Seoul</a> · <a href=\"Osaka.html\">Osaka</a></p>\n<p style=\"margin-top:34px;\">Planning a trip in his footsteps? Every linked city has our full guide: fun facts, maps, ranked hotels and bookable tours. <a href=\"cities.html\">Browse all city guides →</a></p>\n</div>\n</section>",
+ "privacy": "<section class=\"u-black u-clearfix legal-section\" id=\"sec-privacy\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<h1>Privacy Policy &amp; Affiliate Disclosure</h1>\n<p class=\"legal-updated\">Last updated: October 2026</p>\n<h2>Who we are</h2>\n<p>Famous Cities is an independent travel guide to some of the world's most famous cities. If you have any questions about this page, email <a href=\"mailto:YOUR_EMAIL@gmail.com\">YOUR_EMAIL@gmail.com</a>.</p>\n<h2>Affiliate disclosure</h2>\n<p>Some links on this site—for example to hotels, homes, flights and tours—are affiliate links. If you click one and make a booking, Famous Cities may earn a small commission at no extra cost to you. These partners do not pay to be mentioned in our city guides, and we only link to services we think travelers will find useful. Prices and availability are set by each partner and can change at any time.</p>\n<h2>Information we collect</h2>\n<p>You can read Famous Cities without creating an account or giving us any personal information. We only receive personal information, such as your name and email address, if you choose to email us.</p>\n<h2>Cookies and analytics</h2>\n<p>We may use a privacy-friendly analytics service to understand which pages and links are popular, such as page views, the country you are visiting from, your device type and which booking buttons are clicked. This information is used in aggregate to improve the site and is not used to identify you.</p>\n<p>When you click an affiliate link, the partner website (for example Booking.com, Expedia or Viator) may place its own cookies in your browser so it can credit the booking to us. Those cookies are controlled by the partner and covered by its own privacy policy. Some outbound links may also be routed through affiliate networks such as Stay22 or Travelpayouts, which track the referral so the booking can be credited to this site.</p>\n<p>This site also uses your browser's local storage to remember the city pages you have viewed and any travel dates you enter, so they are prefilled when you return. This information stays in your own browser, is never sent to us, and can be cleared by deleting your browser data.</p>\n<h2>Third-party content</h2>\n<p>Some pages include content from other services, such as embedded YouTube videos and links to social networks and Wikipedia. These services may collect information according to their own privacy policies when you interact with them.</p>\n<h2>Donations</h2>\n<p>If you choose to support Famous Cities with a donation, any payment is processed by the payment provider you use, and we do not store your card details.</p>\n<h2>Children</h2>\n<p>Famous Cities is a general travel guide and is not directed at children under 13. We do not knowingly collect personal information from children.</p>\n<h2>Your choices</h2>\n<p>You can block or delete cookies in your browser settings at any time. If you have emailed us and want us to delete your message or contact details, just ask using the email address above.</p>\n<h2>Changes to this page</h2>\n<p>We may update this page from time to time. The date at the top shows when it was last changed.</p>\n</div>\n</section>",
+ "best_cities": "<section class=\"u-black u-clearfix rank-section\" id=\"sec-rankings\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<h1 class=\"cities-heading\">BEST CITIES IN THE WORLD 2026</h1>\n<p class=\"cities-sub\">The 50 best cities on the planet for 2026, ranked by Time Out's survey of more than 24,000 locals and 100+ city experts. Cities with a Famous Cities guide are marked.</p>\n<div class=\"rank-list\">\n<a class=\"rank-row rank-link\" href=\"Melbourne.html\"><span class=\"rank-num\">1</span><span class=\"rank-info\"><span class=\"rank-city\">Melbourne</span><span class=\"rank-country\">Australia</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Shanghai.html\"><span class=\"rank-num\">2</span><span class=\"rank-info\"><span class=\"rank-city\">Shanghai</span><span class=\"rank-country\">China</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Edinburgh.html\"><span class=\"rank-num\">3</span><span class=\"rank-info\"><span class=\"rank-city\">Edinburgh</span><span class=\"rank-country\">Scotland</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"LONDON.html\"><span class=\"rank-num\">4</span><span class=\"rank-info\"><span class=\"rank-city\">London</span><span class=\"rank-country\">United Kingdom</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"New-York.html\"><span class=\"rank-num\">5</span><span class=\"rank-info\"><span class=\"rank-city\">New York</span><span class=\"rank-country\">USA</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Cape-Town.html\"><span class=\"rank-num\">6</span><span class=\"rank-info\"><span class=\"rank-city\">Cape Town</span><span class=\"rank-country\">South Africa</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Mexico-City.html\"><span class=\"rank-num\">7</span><span class=\"rank-info\"><span class=\"rank-city\">Mexico City</span><span class=\"rank-country\">Mexico</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Bangkok.html\"><span class=\"rank-num\">8</span><span class=\"rank-info\"><span class=\"rank-city\">Bangkok</span><span class=\"rank-country\">Thailand</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Seoul.html\"><span class=\"rank-num\">9</span><span class=\"rank-info\"><span class=\"rank-city\">Seoul</span><span class=\"rank-country\">South Korea</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Tokyo.html\"><span class=\"rank-num\">10</span><span class=\"rank-info\"><span class=\"rank-city\">Tokyo</span><span class=\"rank-country\">Japan</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">11</span><span class=\"rank-info\"><span class=\"rank-city\">Zürich</span><span class=\"rank-country\">Switzerland</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Rio-de-Janeiro.html\"><span class=\"rank-num\">12</span><span class=\"rank-info\"><span class=\"rank-city\">Rio de Janeiro</span><span class=\"rank-country\">Brazil</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">13</span><span class=\"rank-info\"><span class=\"rank-city\">Copenhagen</span><span class=\"rank-country\">Denmark</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">14</span><span class=\"rank-info\"><span class=\"rank-city\">São Paulo</span><span class=\"rank-country\">Brazil</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Hong-Kong.html\"><span class=\"rank-num\">15</span><span class=\"rank-info\"><span class=\"rank-city\">Hong Kong</span><span class=\"rank-country\">China</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">16</span><span class=\"rank-info\"><span class=\"rank-city\">Kraków</span><span class=\"rank-country\">Poland</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">17</span><span class=\"rank-info\"><span class=\"rank-city\">Porto</span><span class=\"rank-country\">Portugal</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">18</span><span class=\"rank-info\"><span class=\"rank-city\">Guadalajara</span><span class=\"rank-country\">Mexico</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Madrid.html\"><span class=\"rank-num\">19</span><span class=\"rank-info\"><span class=\"rank-city\">Madrid</span><span class=\"rank-country\">Spain</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">20</span><span class=\"rank-info\"><span class=\"rank-city\">Valencia</span><span class=\"rank-country\">Spain</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Sydney.html\"><span class=\"rank-num\">21</span><span class=\"rank-info\"><span class=\"rank-city\">Sydney</span><span class=\"rank-country\">Australia</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Paris.html\"><span class=\"rank-num\">22</span><span class=\"rank-info\"><span class=\"rank-city\">Paris</span><span class=\"rank-country\">France</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Singapore.html\"><span class=\"rank-num\">23</span><span class=\"rank-info\"><span class=\"rank-city\">Singapore</span><span class=\"rank-country\">Singapore</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">24</span><span class=\"rank-info\"><span class=\"rank-city\">Marrakech</span><span class=\"rank-country\">Morocco</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">25</span><span class=\"rank-info\"><span class=\"rank-city\">Hanoi</span><span class=\"rank-country\">Vietnam</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">26</span><span class=\"rank-info\"><span class=\"rank-city\">Bath</span><span class=\"rank-country\">United Kingdom</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">27</span><span class=\"rank-info\"><span class=\"rank-city\">Bilbao</span><span class=\"rank-country\">Spain</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">28</span><span class=\"rank-info\"><span class=\"rank-city\">Berlin</span><span class=\"rank-country\">Germany</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">29</span><span class=\"rank-info\"><span class=\"rank-city\">Adelaide</span><span class=\"rank-country\">Australia</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Beijing.html\"><span class=\"rank-num\">30</span><span class=\"rank-info\"><span class=\"rank-city\">Beijing</span><span class=\"rank-country\">China</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">31</span><span class=\"rank-info\"><span class=\"rank-city\">Antwerp</span><span class=\"rank-country\">Belgium</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">32</span><span class=\"rank-info\"><span class=\"rank-city\">Chiang Mai</span><span class=\"rank-country\">Thailand</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">33</span><span class=\"rank-info\"><span class=\"rank-city\">Naples</span><span class=\"rank-country\">Italy</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Amsterdam.html\"><span class=\"rank-num\">34</span><span class=\"rank-info\"><span class=\"rank-city\">Amsterdam</span><span class=\"rank-country\">Netherlands</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Medellin.html\"><span class=\"rank-num\">35</span><span class=\"rank-info\"><span class=\"rank-city\">Medellín</span><span class=\"rank-country\">Colombia</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Lima.html\"><span class=\"rank-num\">36</span><span class=\"rank-info\"><span class=\"rank-city\">Lima</span><span class=\"rank-country\">Peru</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">37</span><span class=\"rank-info\"><span class=\"rank-city\">Vancouver</span><span class=\"rank-country\">Canada</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">38</span><span class=\"rank-info\"><span class=\"rank-city\">Ho Chi Minh City</span><span class=\"rank-country\">Vietnam</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">39</span><span class=\"rank-info\"><span class=\"rank-city\">Osaka</span><span class=\"rank-country\">Japan</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">40</span><span class=\"rank-info\"><span class=\"rank-city\">Athens</span><span class=\"rank-country\">Greece</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">41</span><span class=\"rank-info\"><span class=\"rank-city\">Chicago</span><span class=\"rank-country\">USA</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">42</span><span class=\"rank-info\"><span class=\"rank-city\">Cairo</span><span class=\"rank-country\">Egypt</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Buenos-Aires.html\"><span class=\"rank-num\">43</span><span class=\"rank-info\"><span class=\"rank-city\">Buenos Aires</span><span class=\"rank-country\">Argentina</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<div class=\"rank-row\"><span class=\"rank-num\">44</span><span class=\"rank-info\"><span class=\"rank-city\">Vienna</span><span class=\"rank-country\">Austria</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">45</span><span class=\"rank-info\"><span class=\"rank-city\">Dublin</span><span class=\"rank-country\">Ireland</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">46</span><span class=\"rank-info\"><span class=\"rank-city\">San Francisco</span><span class=\"rank-country\">USA</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">47</span><span class=\"rank-info\"><span class=\"rank-city\">Lagos</span><span class=\"rank-country\">Nigeria</span></span></div>\n<div class=\"rank-row\"><span class=\"rank-num\">48</span><span class=\"rank-info\"><span class=\"rank-city\">Auckland</span><span class=\"rank-country\">New Zealand</span></span></div>\n<a class=\"rank-row rank-link\" href=\"Lisbon.html\"><span class=\"rank-num\">49</span><span class=\"rank-info\"><span class=\"rank-city\">Lisbon</span><span class=\"rank-country\">Portugal</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n<a class=\"rank-row rank-link\" href=\"Bogota.html\"><span class=\"rank-num\">50</span><span class=\"rank-info\"><span class=\"rank-city\">Bogotá</span><span class=\"rank-country\">Colombia</span></span><span class=\"rank-guide\">GUIDE →</span></a>\n</div>\n<p class=\"rank-credit\">Source: <a href=\"https://www.timeout.com/travel/best-cities-2026\" rel=\"noopener\" target=\"_blank\">Time Out — The 50 best cities in the world in 2026</a>. Rankings are theirs; guides are ours.</p>\n</div>\n</section>",
+ "image_swap": "<section class=\"u-black u-clearfix u-section-1\" id=\"sec-f315\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<div class=\"u-border-15 u-border-white u-expanded-width u-line u-line-horizontal u-line-1\"></div>\n<h2 class=\"u-custom-font u-font-merriweather u-text u-text-default-lg u-text-default-md u-text-default-sm u-text-default-xl u-text-1\">WHAT THESE CATEGORIES MEAN?\n        </h2>\n<div class=\"u-border-15 u-border-white u-expanded-width u-line u-line-horizontal u-line-2\"></div>\n<div class=\"u-border-15 u-border-white u-line u-line-vertical u-line-3\"></div>\n<div class=\"u-border-15 u-border-white u-line u-line-vertical u-line-4\"></div>\n</div>\n</section>\n<section class=\"u-align-center u-black u-clearfix u-section-2\" id=\"sec-06c6\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<div class=\"u-carousel u-gallery u-gallery-slider u-layout-carousel u-lightbox u-no-transition u-show-text-on-hover u-gallery-1\" data-interval=\"5000\" data-u-ride=\"carousel\" id=\"carousel-f035\">\n<ol class=\"u-absolute-hcenter u-carousel-indicators u-carousel-indicators-1\">\n<li class=\"u-active u-grey-70 u-shape-circle\" data-u-slide-to=\"0\" data-u-target=\"#carousel-f035\" style=\"width: 10px; height: 10px;\"></li>\n<li class=\"u-grey-70 u-shape-circle\" data-u-slide-to=\"1\" data-u-target=\"#carousel-f035\" style=\"width: 10px; height: 10px;\"></li>\n<li class=\"u-grey-70 u-shape-circle\" data-u-slide-to=\"2\" data-u-target=\"#carousel-f035\" style=\"width: 10px; height: 10px;\"></li>\n<li class=\"u-grey-70 u-shape-circle\" data-u-slide-to=\"3\" data-u-target=\"#carousel-f035\" style=\"width: 10px; height: 10px;\"></li>\n<li class=\"u-grey-70 u-shape-circle\" data-u-slide-to=\"4\" data-u-target=\"#carousel-f035\" style=\"width: 10px; height: 10px;\"></li>\n</ol>\n<div class=\"u-carousel-inner u-gallery-inner\" role=\"listbox\">\n<div class=\"u-active u-carousel-item u-effect-fade u-gallery-item u-carousel-item-1\">\n<div class=\"u-back-slide\" data-image-height=\"780\" data-image-width=\"790\">\n<img alt=\"programming1\" class=\"u-back-image u-expanded\" src=\"images/big-programming1.png\"/>\n</div>\n<div class=\"u-align-center u-over-slide u-shading u-valign-bottom u-over-slide-1\">\n<h3 class=\"u-gallery-heading\">Programming</h3>\n<p class=\"u-gallery-text\"></p>\n</div>\n</div>\n<div class=\"u-carousel-item u-effect-fade u-gallery-item u-carousel-item-2\">\n<div class=\"u-back-slide\" data-image-height=\"1620\" data-image-width=\"1230\">\n<img alt=\"location1\" class=\"u-back-image u-expanded\" src=\"images/big-location1.png\"/>\n</div>\n<div class=\"u-align-center u-over-slide u-shading u-valign-bottom u-over-slide-2\">\n<h3 class=\"u-gallery-heading\">Location</h3>\n<p class=\"u-gallery-text\"></p>\n</div>\n</div>\n<div class=\"u-carousel-item u-effect-fade u-gallery-item u-carousel-item-3\" data-image-height=\"660\" data-image-width=\"700\">\n<div class=\"u-back-slide\">\n<img alt=\"Promotion ranking icon\" class=\"u-back-image u-expanded\" src=\"images/big-promotion1.png\"/>\n</div>\n<div class=\"u-align-center u-over-slide u-shading u-valign-bottom u-over-slide-3\">\n<h3 class=\"u-gallery-heading\">Promotion</h3>\n<p class=\"u-gallery-text\"></p>\n</div>\n<style data-mode=\"XL\"></style>\n<style data-mode=\"LG\" data-visited=\"true\"></style>\n<style data-mode=\"MD\"></style>\n<style data-mode=\"SM\"></style>\n<style data-mode=\"XS\" data-visited=\"true\"></style>\n</div>\n<div class=\"u-carousel-item u-effect-fade u-gallery-item u-carousel-item-4\" data-image-height=\"2000\" data-image-width=\"2000\">\n<div class=\"u-back-slide\">\n<img alt=\"8ceef0f2e5eb3c6fef934a5a85586c74b7cc4b335ddb82317c160b1d901f802fb3651119f3efe25ec61d795cc1adc46e851c5194d354c98591b5c5 1280\" class=\"u-back-image u-expanded\" src=\"images/big-prosperity-icon.png\"/>\n</div>\n<div class=\"u-align-center u-over-slide u-shading u-valign-bottom u-over-slide-4\">\n<h3 class=\"u-gallery-heading\">Prosperity</h3>\n<p class=\"u-gallery-text\"></p>\n</div>\n<style data-mode=\"XL\"></style>\n<style data-mode=\"LG\"></style>\n<style data-mode=\"MD\"></style>\n<style data-mode=\"SM\"></style>\n<style data-mode=\"XS\" data-visited=\"true\"></style>\n</div>\n<div class=\"u-carousel-item u-effect-fade u-gallery-item u-carousel-item-5\" data-image-height=\"670\" data-image-width=\"770\">\n<div class=\"u-back-slide\">\n<img alt=\"Highlight ranking icon\" class=\"u-back-image u-expanded\" src=\"images/big-product1.png\"/>\n</div>\n<div class=\"u-align-center u-over-slide u-shading u-valign-bottom u-over-slide-5\">\n<h3 class=\"u-gallery-heading\">Product</h3>\n<p class=\"u-gallery-text\"></p>\n</div>\n<style data-mode=\"XL\"></style>\n<style data-mode=\"LG\"></style>\n<style data-mode=\"MD\"></style>\n<style data-mode=\"SM\"></style>\n<style data-mode=\"XS\" data-visited=\"true\"></style>\n</div>\n</div>\n<a class=\"u-absolute-vcenter u-carousel-control u-carousel-control-prev u-grey-70 u-icon-circle u-opacity u-opacity-70 u-spacing-10 u-text-white u-carousel-control-1\" data-u-slide=\"prev\" href=\"#carousel-f035\" role=\"button\">\n<span aria-hidden=\"true\">\n<svg viewbox=\"0 0 451.847 451.847\"><path d=\"M97.141,225.92c0-8.095,3.091-16.192,9.259-22.366L300.689,9.27c12.359-12.359,32.397-12.359,44.751,0\nc12.354,12.354,12.354,32.388,0,44.748L173.525,225.92l171.903,171.909c12.354,12.354,12.354,32.391,0,44.744\nc-12.354,12.365-32.386,12.365-44.745,0l-194.29-194.281C100.226,242.115,97.141,234.018,97.141,225.92z\"></path></svg>\n</span>\n<span class=\"sr-only\">\n<svg viewbox=\"0 0 451.847 451.847\"><path d=\"M97.141,225.92c0-8.095,3.091-16.192,9.259-22.366L300.689,9.27c12.359-12.359,32.397-12.359,44.751,0\nc12.354,12.354,12.354,32.388,0,44.748L173.525,225.92l171.903,171.909c12.354,12.354,12.354,32.391,0,44.744\nc-12.354,12.365-32.386,12.365-44.745,0l-194.29-194.281C100.226,242.115,97.141,234.018,97.141,225.92z\"></path></svg>\n</span>\n</a>\n<a class=\"u-absolute-vcenter u-carousel-control u-carousel-control-next u-grey-70 u-icon-circle u-opacity u-opacity-70 u-spacing-10 u-text-white u-carousel-control-2\" data-u-slide=\"next\" href=\"#carousel-f035\" role=\"button\">\n<span aria-hidden=\"true\">\n<svg viewbox=\"0 0 451.846 451.847\"><path d=\"M345.441,248.292L151.154,442.573c-12.359,12.365-32.397,12.365-44.75,0c-12.354-12.354-12.354-32.391,0-44.744\nL278.318,225.92L106.409,54.017c-12.354-12.359-12.354-32.394,0-44.748c12.354-12.359,32.391-12.359,44.75,0l194.287,194.284\nc6.177,6.18,9.262,14.271,9.262,22.366C354.708,234.018,351.617,242.115,345.441,248.292z\"></path></svg>\n</span>\n<span class=\"sr-only\">\n<svg viewbox=\"0 0 451.846 451.847\"><path d=\"M345.441,248.292L151.154,442.573c-12.359,12.365-32.397,12.365-44.75,0c-12.354-12.354-12.354-32.391,0-44.744\nL278.318,225.92L106.409,54.017c-12.354-12.359-12.354-32.394,0-44.748c12.354-12.359,32.391-12.359,44.75,0l194.287,194.284\nc6.177,6.18,9.262,14.271,9.262,22.366C354.708,234.018,351.617,242.115,345.441,248.292z\"></path></svg>\n</span>\n</a>\n</div>\n<div class=\"u-border-15 u-border-white u-line u-line-vertical u-line-1\"></div>\n<div class=\"u-border-15 u-border-white u-line u-line-vertical u-line-2\"></div>\n<div class=\"u-border-15 u-border-white u-expanded-width u-line u-line-horizontal u-line-3\"></div>\n</div>\n</section>\n<section class=\"u-clearfix u-section-3\" id=\"sec-6dc5\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<div class=\"u-repeater u-repeater-1\">\n<div class=\"u-container-style u-list-item u-repeater-item u-video-cover u-white\" id=\"location\">\n<div class=\"u-container-layout u-similar-container u-valign-bottom-xs u-container-layout-1\">\n<h3 class=\"u-text u-text-default u-text-1\">Location</h3>\n<div class=\"u-border-4 u-border-palette-3-base u-expanded-width u-line u-line-horizontal u-line-1\"></div>\n<img alt=\"location1\" class=\"u-image u-image-default u-image-1\" data-image-height=\"324\" data-image-width=\"246\" src=\"images/location1.png\"/>\n<p class=\"u-text u-text-default u-text-2\"> The perceived quality of a city’s natural and built environment, including the sub-categories of Weather, Safety, Neighborhoods &amp; Landmarks, and Outdoors.</p>\n</div>\n</div>\n<div class=\"u-container-style u-list-item u-repeater-item u-video-cover u-white\" id=\"product\">\n<div class=\"u-container-layout u-similar-container u-valign-bottom-xs u-container-layout-2\">\n<h3 class=\"u-text u-text-default u-text-3\">Product</h3>\n<div class=\"u-border-4 u-border-palette-3-base u-expanded-width u-line u-line-horizontal u-line-2\"></div>\n<img alt=\"Highlight ranking icon\" class=\"u-image u-image-default u-image-2\" data-image-height=\"134\" data-image-width=\"154\" src=\"images/product1.png\"/>\n<p class=\"u-text u-text-default u-text-4\"> A city’s key institutions, attractions and infrastructure, including the sub-categories of Airport Connectivity, Attractions, Museums, University Ranking, Convention Center, and Pro Sports teams.</p>\n</div>\n</div>\n<div class=\"u-container-style u-list-item u-repeater-item u-video-cover u-white\" id=\"programming\">\n<div class=\"u-container-layout u-similar-container u-valign-bottom-xs u-container-layout-3\">\n<h3 class=\"u-text u-text-default u-text-5\">Programming</h3>\n<div class=\"u-border-4 u-border-palette-3-base u-expanded-width u-line u-line-horizontal u-line-3\"></div>\n<img alt=\"programming1\" class=\"u-image u-image-default u-image-3\" data-image-height=\"156\" data-image-width=\"158\" src=\"images/programming1.png\"/>\n<p class=\"u-text u-text-default u-text-6\"> The arts, culture, entertainment and culinary scene in a city, including the sub-categories of Shopping, Culture, Restaurants, and Nightlife.</p>\n</div>\n</div>\n<div class=\"u-container-style u-list-item u-repeater-item u-video-cover u-white\" id=\"people\">\n<div class=\"u-container-layout u-similar-container u-valign-bottom-xs u-container-layout-4\">\n<h3 class=\"u-text u-text-default u-text-7\">People</h3>\n<div class=\"u-border-4 u-border-palette-3-base u-expanded-width u-line u-line-horizontal u-line-4\"></div>\n<img alt=\"person2\" class=\"u-image u-image-default u-image-4\" data-image-height=\"520\" data-image-width=\"608\" src=\"images/person2.png\"/>\n<p class=\"u-text u-text-default u-text-8\"> The immigration rate and diversity of a city, including the sub-categories of Foreign Born and Educational Attainment.</p>\n</div>\n</div>\n<div class=\"u-container-style u-list-item u-repeater-item u-video-cover u-white\" id=\"prosperity\">\n<div class=\"u-container-layout u-similar-container u-valign-bottom-xs u-container-layout-5\">\n<h3 class=\"u-text u-text-default u-text-9\">Prosperity</h3>\n<div class=\"u-border-4 u-border-palette-3-base u-expanded-width u-line u-line-horizontal u-line-5\"></div>\n<img alt=\"8ceef0f2e5eb3c6fef934a5a85586c74b7cc4b335ddb82317c160b1d901f802fb3651119f3efe25ec61d795cc1adc46e851c5194d354c98591b5c5 1280\" class=\"u-image u-image-default u-image-5\" data-image-height=\"1280\" data-image-width=\"1280\" src=\"images/prosperity-icon.png\"/>\n<p class=\"u-text u-text-default u-text-10\"> A city’s employment and corporate head offices, including the sub-categories of Fortune 500 Companies and Household Income as well as Employment Rate and Income Equality for the 2021 America’s Best Cities rankings.</p>\n</div>\n<div class=\"u-container-style u-list-item u-repeater-item u-video-cover u-white\" id=\"promotion\">\n<div class=\"u-container-layout u-similar-container u-valign-bottom-xs u-container-layout-1\">\n<h3 class=\"u-text u-text-default u-text-1\">Promotion</h3>\n<div class=\"u-border-4 u-border-palette-3-base u-expanded-width u-line u-line-horizontal u-line-1\"></div>\n<img alt=\"promotion1\" class=\"u-image u-image-default u-image-1\" data-image-height=\"132\" data-image-width=\"140\" src=\"images/promotion1.png\"/>\n<p class=\"u-text u-text-default u-text-2\"> A city's online presence and how widely its story is shared, including the sub-categories of Google Searches, Tripadvisor Reviews, Instagram Hashtags and Facebook Check-ins.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section class=\"u-align-center u-clearfix u-image u-section-4\" data-image-height=\"664\" data-image-width=\"1046\" id=\"sec-53c4\">\n<div class=\"u-clearfix u-sheet u-sheet-1\">\n<div class=\"u-image u-image-default u-image-1\" style=\"position:relative;\">\n<img alt=\"Legend of ranking icons\" src=\"images/Legend.png\" style=\"display:block;width:100%;height:auto;\"/>\n<a aria-label=\"People\" href=\"Best-City-Image-Swap.html#people\" style=\"position:absolute;left:4%;top:33%;width:32%;height:27%;\" title=\"People\"></a>\n<a aria-label=\"Location\" href=\"Best-City-Image-Swap.html#location\" style=\"position:absolute;left:34%;top:33%;width:24%;height:27%;\" title=\"Location\"></a>\n<a aria-label=\"Promotion\" href=\"Best-City-Image-Swap.html#promotion\" style=\"position:absolute;left:58%;top:32%;width:30%;height:27%;\" title=\"Promotion\"></a>\n<a aria-label=\"Prosperity\" href=\"Best-City-Image-Swap.html#prosperity\" style=\"position:absolute;left:4%;top:61%;width:32%;height:30%;\" title=\"Prosperity\"></a>\n<a aria-label=\"Programming\" href=\"Best-City-Image-Swap.html#programming\" style=\"position:absolute;left:30%;top:61%;width:30%;height:30%;\" title=\"Programming\"></a>\n<a aria-label=\"Product\" href=\"Best-City-Image-Swap.html#product\" style=\"position:absolute;left:60%;top:61%;width:30%;height:30%;\" title=\"Product\"></a>\n</div>\n</div></section>",
+ "cities_dir": [
+  {
+   "region": "EUROPE",
+   "cities": [
+    {
+     "slug": "LONDON",
+     "name": "LONDONUnited Kingdom",
+     "img": "images/London.png"
+    },
+    {
+     "slug": "Paris",
+     "name": "PARISFrance",
+     "img": "images/Paris.png"
+    },
+    {
+     "slug": "Edinburgh",
+     "name": "EDINBURGHScotland",
+     "img": "images/Edinburgh.png"
+    },
+    {
+     "slug": "Barcelona",
+     "name": "BARCELONASpain",
+     "img": "images/Barcelona.png"
+    },
+    {
+     "slug": "Rome",
+     "name": "ROMEItaly",
+     "img": "images/Rome.png"
+    },
+    {
+     "slug": "Madrid",
+     "name": "MADRIDSpain",
+     "img": "images/Madrid.png"
+    },
+    {
+     "slug": "Amsterdam",
+     "name": "AMSTERDAMNetherlands",
+     "img": "images/Amsterdam.png"
+    },
+    {
+     "slug": "Lisbon",
+     "name": "LISBONPortugal",
+     "img": "images/Lisbon.png"
+    },
+    {
+     "slug": "Istanbul",
+     "name": "ISTANBULTürkiye",
+     "img": "images/Istanbul.png"
+    },
+    {
+     "slug": "Oslo",
+     "name": "OSLONorway",
+     "img": "images/Oslo.png"
+    },
+    {
+     "slug": "Warsaw",
+     "name": "WARSAWPoland",
+     "img": "images/Warsaw.png"
+    },
+    {
+     "slug": "Munich",
+     "name": "MUNICHGermany",
+     "img": "images/Munich.png"
+    },
+    {
+     "slug": "Stockholm",
+     "name": "STOCKHOLMSweden",
+     "img": "images/Stockholm.png"
+    },
+    {
+     "slug": "Copenhagen",
+     "name": "COPENHAGENDenmark",
+     "img": "images/Copenhagen.png"
+    },
+    {
+     "slug": "Helsinki",
+     "name": "HELSINKIFinland",
+     "img": "images/Helsinki.png"
+    },
+    {
+     "slug": "Tallinn",
+     "name": "TALLINNEstonia",
+     "img": "images/Tallinn.png"
+    },
+    {
+     "slug": "Riga",
+     "name": "RIGALatvia",
+     "img": "images/Riga.png"
+    },
+    {
+     "slug": "Vilnius",
+     "name": "VILNIUSLithuania",
+     "img": "images/Vilnius.png"
+    },
+    {
+     "slug": "Budapest",
+     "name": "BUDAPESTHungary",
+     "img": "images/Budapest.png"
+    },
+    {
+     "slug": "Bucharest",
+     "name": "BUCHARESTRomania",
+     "img": "images/Bucharest.png"
+    },
+    {
+     "slug": "Belgrade",
+     "name": "BELGRADESerbia",
+     "img": "images/Belgrade.png"
+    },
+    {
+     "slug": "Sofia",
+     "name": "SOFIABulgaria",
+     "img": "images/Sofia.png"
+    },
+    {
+     "slug": "Sarajevo",
+     "name": "SARAJEVOBosnia and Herzegovina",
+     "img": "images/Sarajevo.png"
+    },
+    {
+     "slug": "Skopje",
+     "name": "SKOPJENorth Macedonia",
+     "img": "images/Skopje.png"
+    },
+    {
+     "slug": "Tirana",
+     "name": "TIRANAAlbania",
+     "img": "images/Tirana.png"
+    }
+   ]
+  },
+  {
+   "region": "ASIA",
+   "cities": [
+    {
+     "slug": "Shanghai",
+     "name": "SHANGHAIChina",
+     "img": "images/Shanghai.png"
+    },
+    {
+     "slug": "Hong-Kong",
+     "name": "HONG KONGChina",
+     "img": "images/Hong-Kong.png"
+    },
+    {
+     "slug": "Beijing",
+     "name": "BEIJINGChina",
+     "img": "images/Beijing.png"
+    },
+    {
+     "slug": "Tokyo",
+     "name": "TOKYOJapan",
+     "img": "images/Tokyo.png"
+    },
+    {
+     "slug": "Seoul",
+     "name": "SEOULSouth Korea",
+     "img": "images/Seoul.png"
+    },
+    {
+     "slug": "Singapore",
+     "name": "SINGAPORESingapore",
+     "img": "images/Singapor.png"
+    },
+    {
+     "slug": "Bangkok",
+     "name": "BANGKOKThailand",
+     "img": "images/Bangkok.png"
+    },
+    {
+     "slug": "Shenzhen",
+     "name": "SHENZHENChina",
+     "img": "images/Shenzhen.png"
+    },
+    {
+     "slug": "Chongqing",
+     "name": "CHONGQINGChina",
+     "img": "images/Chongqing.png"
+    },
+    {
+     "slug": "Changsha",
+     "name": "CHANGSHAChina",
+     "img": "images/Changsha.png"
+    },
+    {
+     "slug": "Manila",
+     "name": "MANILAPhilippines",
+     "img": "images/Manila.png"
+    },
+    {
+     "slug": "Kuala-Lumpur",
+     "name": "KUALA LUMPURMalaysia",
+     "img": "images/Kuala-Lumpur.png"
+    },
+    {
+     "slug": "Hanoi",
+     "name": "HANOIVietnam",
+     "img": "images/Hanoi.png"
+    },
+    {
+     "slug": "Osaka",
+     "name": "OSAKAJapan",
+     "img": "images/Osaka.png"
+    },
+    {
+     "slug": "Jakarta",
+     "name": "JAKARTAIndonesia",
+     "img": "images/Jakarta.png"
+    },
+    {
+     "slug": "Phnom-Penh",
+     "name": "PHNOM PENHCambodia",
+     "img": "images/Phnom-Penh.png"
+    },
+    {
+     "slug": "Zhengzhou",
+     "name": "ZHENGZHOUChina",
+     "img": "images/Zhengzhou.png"
+    },
+    {
+     "slug": "Ulaanbaatar",
+     "name": "ULAANBAATARMongolia",
+     "img": "images/Ulaanbaatar.png"
+    }
+   ]
+  },
+  {
+   "region": "MIDDLE EAST",
+   "cities": [
+    {
+     "slug": "Dubai",
+     "name": "DUBAIUnited Arab Emirates",
+     "img": "images/Dubai.png"
+    },
+    {
+     "slug": "Abu-Dhabi",
+     "name": "ABU DHABIUnited Arab Emirates",
+     "img": "images/Abu-Dhabi.png"
+    },
+    {
+     "slug": "Doha",
+     "name": "DOHAQatar",
+     "img": "images/Doha.png"
+    },
+    {
+     "slug": "Riyadh",
+     "name": "RIYADHSaudi Arabia",
+     "img": "images/Riyadh.png"
+    }
+   ]
+  },
+  {
+   "region": "AFRICA",
+   "cities": [
+    {
+     "slug": "Cape-Town",
+     "name": "CAPE TOWNSouth Africa",
+     "img": "images/Cape-Town.png"
+    },
+    {
+     "slug": "Nairobi",
+     "name": "NAIROBIKenya",
+     "img": "images/Nairobi.png"
+    },
+    {
+     "slug": "Lagos",
+     "name": "LAGOSNigeria",
+     "img": "images/Lagos.png"
+    },
+    {
+     "slug": "Accra",
+     "name": "ACCRAGhana",
+     "img": "images/Accra.png"
+    },
+    {
+     "slug": "Cairo",
+     "name": "CAIROEgypt",
+     "img": "images/Cairo.png"
+    },
+    {
+     "slug": "Marrakesh",
+     "name": "MARRAKESHMorocco",
+     "img": "images/Marrakesh.png"
+    },
+    {
+     "slug": "Dakar",
+     "name": "DAKARSenegal",
+     "img": "images/Dakar.png"
+    },
+    {
+     "slug": "Addis-Ababa",
+     "name": "ADDIS ABABAEthiopia",
+     "img": "images/Addis-Ababa.png"
+    },
+    {
+     "slug": "Luanda",
+     "name": "LUANDAAngola",
+     "img": "images/Luanda.png"
+    },
+    {
+     "slug": "Maputo",
+     "name": "MAPUTOMozambique",
+     "img": "images/Maputo.png"
+    },
+    {
+     "slug": "Windhoek",
+     "name": "WINDHOEKNamibia",
+     "img": "images/Windhoek.png"
+    },
+    {
+     "slug": "Gaborone",
+     "name": "GABORONEBotswana",
+     "img": "images/Gaborone.png"
+    },
+    {
+     "slug": "Lusaka",
+     "name": "LUSAKAZambia",
+     "img": "images/Lusaka.png"
+    },
+    {
+     "slug": "Harare",
+     "name": "HARAREZimbabwe",
+     "img": "images/Harare.png"
+    }
+   ]
+  },
+  {
+   "region": "NORTH AMERICA",
+   "cities": [
+    {
+     "slug": "New-York",
+     "name": "NEW YORKUSA",
+     "img": "images/NewYork.png"
+    },
+    {
+     "slug": "Las-Vegas",
+     "name": "LAS VEGASUSA",
+     "img": "images/Las-Vegas.png"
+    },
+    {
+     "slug": "Mexico-City",
+     "name": "MEXICO CITYMexico",
+     "img": "images/Mexico-City.png"
+    },
+    {
+     "slug": "Tamarindo",
+     "name": "TAMARINDOCosta Rica",
+     "img": "images/Tamarindo.png"
+    },
+    {
+     "slug": "La-Fortuna",
+     "name": "LA FORTUNACosta Rica",
+     "img": "images/La-Fortuna.png"
+    },
+    {
+     "slug": "Manuel-Antonio",
+     "name": "MANUEL ANTONIOCosta Rica",
+     "img": "images/Manuel-Antonio.png"
+    },
+    {
+     "slug": "Santa-Teresa",
+     "name": "SANTA TERESACosta Rica",
+     "img": "images/Santa-Teresa.png"
+    },
+    {
+     "slug": "Nosara",
+     "name": "NOSARACosta Rica",
+     "img": "images/Nosara.png"
+    }
+   ]
+  },
+  {
+   "region": "SOUTH AMERICA",
+   "cities": [
+    {
+     "slug": "Buenos-Aires",
+     "name": "BUENOS AIRESArgentina",
+     "img": "images/Buenos-Aires.png"
+    },
+    {
+     "slug": "Rio-de-Janeiro",
+     "name": "RIO DE JANEIROBrazil",
+     "img": "images/Rio-de-Janeiro.png"
+    },
+    {
+     "slug": "Medellin",
+     "name": "MEDELLÍNColombia",
+     "img": "images/Medellin.png"
+    },
+    {
+     "slug": "Lima",
+     "name": "LIMAPeru",
+     "img": "images/Lima.png"
+    },
+    {
+     "slug": "Bogota",
+     "name": "BOGOTÁColombia",
+     "img": "images/Bogota.png"
+    },
+    {
+     "slug": "Cartagena",
+     "name": "CARTAGENAColombia",
+     "img": "images/Cartagena.png"
+    },
+    {
+     "slug": "La-Paz",
+     "name": "LA PAZBolivia",
+     "img": "images/La-Paz.png"
+    },
+    {
+     "slug": "Cusco",
+     "name": "CUSCOPeru",
+     "img": "images/Cusco.png"
+    },
+    {
+     "slug": "Sucre",
+     "name": "SUCREBolivia",
+     "img": "images/Sucre.png"
+    },
+    {
+     "slug": "Arequipa",
+     "name": "AREQUIPAPeru",
+     "img": "images/Arequipa.png"
+    },
+    {
+     "slug": "Bariloche",
+     "name": "BARILOCHEArgentina",
+     "img": "images/Bariloche.png"
+    },
+    {
+     "slug": "Cajamarca",
+     "name": "CAJAMARCAPeru",
+     "img": "images/Cajamarca.png"
+    },
+    {
+     "slug": "Cordoba",
+     "name": "CÓRDOBAArgentina",
+     "img": "images/Cordoba.png"
+    },
+    {
+     "slug": "Cuenca",
+     "name": "CUENCAEcuador",
+     "img": "images/Cuenca.png"
+    },
+    {
+     "slug": "Valparaiso",
+     "name": "VALPARAÍSOChile",
+     "img": "images/Valparaiso.png"
+    },
+    {
+     "slug": "Santiago",
+     "name": "SANTIAGOChile",
+     "img": "images/Santiago.png"
+    }
+   ]
+  },
+  {
+   "region": "OCEANIA",
+   "cities": [
+    {
+     "slug": "Melbourne",
+     "name": "MELBOURNEAustralia",
+     "img": "images/Melbourne.png"
+    },
+    {
+     "slug": "Sydney",
+     "name": "SYDNEYAustralia",
+     "img": "images/Sydney.png"
+    },
+    {
+     "slug": "Auckland",
+     "name": "AUCKLANDNew Zealand",
+     "img": "images/Auckland.png"
+    },
+    {
+     "slug": "Brisbane",
+     "name": "BRISBANEAustralia",
+     "img": "images/Brisbane.png"
+    },
+    {
+     "slug": "Perth",
+     "name": "PERTHAustralia",
+     "img": "images/Perth.png"
+    },
+    {
+     "slug": "Adelaide",
+     "name": "ADELAIDEAustralia",
+     "img": "images/Adelaide.png"
+    },
+    {
+     "slug": "Queenstown",
+     "name": "QUEENSTOWNNew Zealand",
+     "img": "images/Queenstown.png"
+    }
+   ]
+  }
+ ]
+}

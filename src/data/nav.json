@@ -1,0 +1,405 @@
+[
+ {
+  "region": "EUROPE",
+  "cities": [
+   {
+    "slug": "LONDON",
+    "name": "London"
+   },
+   {
+    "slug": "Paris",
+    "name": "Paris"
+   },
+   {
+    "slug": "Edinburgh",
+    "name": "Edinburgh"
+   },
+   {
+    "slug": "Barcelona",
+    "name": "Barcelona"
+   },
+   {
+    "slug": "Rome",
+    "name": "Rome"
+   },
+   {
+    "slug": "Madrid",
+    "name": "Madrid"
+   },
+   {
+    "slug": "Amsterdam",
+    "name": "Amsterdam"
+   },
+   {
+    "slug": "Lisbon",
+    "name": "Lisbon"
+   },
+   {
+    "slug": "Istanbul",
+    "name": "Istanbul"
+   },
+   {
+    "slug": "Oslo",
+    "name": "Oslo"
+   },
+   {
+    "slug": "Warsaw",
+    "name": "Warsaw"
+   },
+   {
+    "slug": "Munich",
+    "name": "Munich"
+   },
+   {
+    "slug": "Stockholm",
+    "name": "Stockholm"
+   },
+   {
+    "slug": "Copenhagen",
+    "name": "Copenhagen"
+   },
+   {
+    "slug": "Helsinki",
+    "name": "Helsinki"
+   },
+   {
+    "slug": "Tallinn",
+    "name": "Tallinn"
+   },
+   {
+    "slug": "Riga",
+    "name": "Riga"
+   },
+   {
+    "slug": "Vilnius",
+    "name": "Vilnius"
+   },
+   {
+    "slug": "Budapest",
+    "name": "Budapest"
+   },
+   {
+    "slug": "Bucharest",
+    "name": "Bucharest"
+   },
+   {
+    "slug": "Belgrade",
+    "name": "Belgrade"
+   },
+   {
+    "slug": "Sofia",
+    "name": "Sofia"
+   },
+   {
+    "slug": "Sarajevo",
+    "name": "Sarajevo"
+   },
+   {
+    "slug": "Skopje",
+    "name": "Skopje"
+   },
+   {
+    "slug": "Tirana",
+    "name": "Tirana"
+   }
+  ]
+ },
+ {
+  "region": "ASIA",
+  "cities": [
+   {
+    "slug": "Shanghai",
+    "name": "Shanghai"
+   },
+   {
+    "slug": "Hong-Kong",
+    "name": "Hong Kong"
+   },
+   {
+    "slug": "Beijing",
+    "name": "Beijing"
+   },
+   {
+    "slug": "Tokyo",
+    "name": "Tokyo"
+   },
+   {
+    "slug": "Seoul",
+    "name": "Seoul"
+   },
+   {
+    "slug": "Singapore",
+    "name": "Singapore"
+   },
+   {
+    "slug": "Bangkok",
+    "name": "Bangkok"
+   },
+   {
+    "slug": "Shenzhen",
+    "name": "Shenzhen"
+   },
+   {
+    "slug": "Chongqing",
+    "name": "Chongqing"
+   },
+   {
+    "slug": "Changsha",
+    "name": "Changsha"
+   },
+   {
+    "slug": "Manila",
+    "name": "Manila"
+   },
+   {
+    "slug": "Kuala-Lumpur",
+    "name": "Kuala Lumpur"
+   },
+   {
+    "slug": "Hanoi",
+    "name": "Hanoi"
+   },
+   {
+    "slug": "Osaka",
+    "name": "Osaka"
+   },
+   {
+    "slug": "Jakarta",
+    "name": "Jakarta"
+   },
+   {
+    "slug": "Phnom-Penh",
+    "name": "Phnom Penh"
+   },
+   {
+    "slug": "Zhengzhou",
+    "name": "Zhengzhou"
+   },
+   {
+    "slug": "Ulaanbaatar",
+    "name": "Ulaanbaatar"
+   }
+  ]
+ },
+ {
+  "region": "MIDDLE EAST",
+  "cities": [
+   {
+    "slug": "Dubai",
+    "name": "Dubai"
+   },
+   {
+    "slug": "Abu-Dhabi",
+    "name": "Abu Dhabi"
+   },
+   {
+    "slug": "Doha",
+    "name": "Doha"
+   },
+   {
+    "slug": "Riyadh",
+    "name": "Riyadh"
+   }
+  ]
+ },
+ {
+  "region": "AFRICA",
+  "cities": [
+   {
+    "slug": "Cape-Town",
+    "name": "Cape Town"
+   },
+   {
+    "slug": "Nairobi",
+    "name": "Nairobi"
+   },
+   {
+    "slug": "Lagos",
+    "name": "Lagos"
+   },
+   {
+    "slug": "Accra",
+    "name": "Accra"
+   },
+   {
+    "slug": "Cairo",
+    "name": "Cairo"
+   },
+   {
+    "slug": "Marrakesh",
+    "name": "Marrakesh"
+   },
+   {
+    "slug": "Dakar",
+    "name": "Dakar"
+   },
+   {
+    "slug": "Addis-Ababa",
+    "name": "Addis Ababa"
+   },
+   {
+    "slug": "Luanda",
+    "name": "Luanda"
+   },
+   {
+    "slug": "Maputo",
+    "name": "Maputo"
+   },
+   {
+    "slug": "Windhoek",
+    "name": "Windhoek"
+   },
+   {
+    "slug": "Gaborone",
+    "name": "Gaborone"
+   },
+   {
+    "slug": "Lusaka",
+    "name": "Lusaka"
+   },
+   {
+    "slug": "Harare",
+    "name": "Harare"
+   }
+  ]
+ },
+ {
+  "region": "NORTH AMERICA",
+  "cities": [
+   {
+    "slug": "New-York",
+    "name": "New York"
+   },
+   {
+    "slug": "Las-Vegas",
+    "name": "Las Vegas"
+   },
+   {
+    "slug": "Mexico-City",
+    "name": "Mexico City"
+   },
+   {
+    "slug": "Tamarindo",
+    "name": "Tamarindo"
+   },
+   {
+    "slug": "La-Fortuna",
+    "name": "La Fortuna"
+   },
+   {
+    "slug": "Manuel-Antonio",
+    "name": "Manuel Antonio"
+   },
+   {
+    "slug": "Santa-Teresa",
+    "name": "Santa Teresa"
+   },
+   {
+    "slug": "Nosara",
+    "name": "Nosara"
+   }
+  ]
+ },
+ {
+  "region": "SOUTH AMERICA",
+  "cities": [
+   {
+    "slug": "Buenos-Aires",
+    "name": "Buenos Aires"
+   },
+   {
+    "slug": "Rio-de-Janeiro",
+    "name": "Rio de Janeiro"
+   },
+   {
+    "slug": "Medellin",
+    "name": "Medellín"
+   },
+   {
+    "slug": "Lima",
+    "name": "Lima"
+   },
+   {
+    "slug": "Bogota",
+    "name": "Bogotá"
+   },
+   {
+    "slug": "Cartagena",
+    "name": "Cartagena"
+   },
+   {
+    "slug": "La-Paz",
+    "name": "La Paz"
+   },
+   {
+    "slug": "Cusco",
+    "name": "Cusco"
+   },
+   {
+    "slug": "Sucre",
+    "name": "Sucre"
+   },
+   {
+    "slug": "Arequipa",
+    "name": "Arequipa"
+   },
+   {
+    "slug": "Bariloche",
+    "name": "Bariloche"
+   },
+   {
+    "slug": "Cajamarca",
+    "name": "Cajamarca"
+   },
+   {
+    "slug": "Cordoba",
+    "name": "Córdoba"
+   },
+   {
+    "slug": "Cuenca",
+    "name": "Cuenca"
+   },
+   {
+    "slug": "Valparaiso",
+    "name": "Valparaíso"
+   },
+   {
+    "slug": "Santiago",
+    "name": "Santiago"
+   }
+  ]
+ },
+ {
+  "region": "OCEANIA",
+  "cities": [
+   {
+    "slug": "Melbourne",
+    "name": "Melbourne"
+   },
+   {
+    "slug": "Sydney",
+    "name": "Sydney"
+   },
+   {
+    "slug": "Auckland",
+    "name": "Auckland"
+   },
+   {
+    "slug": "Brisbane",
+    "name": "Brisbane"
+   },
+   {
+    "slug": "Perth",
+    "name": "Perth"
+   },
+   {
+    "slug": "Adelaide",
+    "name": "Adelaide"
+   },
+   {
+    "slug": "Queenstown",
+    "name": "Queenstown"
+   }
+  ]
+ }
+]

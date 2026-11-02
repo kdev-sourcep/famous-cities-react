@@ -1,0 +1,45 @@
+{
+ "location": {
+  "title": "Location",
+  "paras": [
+   "The perceived quality of a city’s natural and built environment, including the sub-categories of Weather, Safety, Neighborhoods & Landmarks, and Outdoors."
+  ],
+  "img": null
+ },
+ "product": {
+  "title": "Product",
+  "paras": [
+   "A city’s key institutions, attractions and infrastructure, including the sub-categories of Airport Connectivity, Attractions, Museums, University Ranking, Convention Center, and Pro Sports teams."
+  ],
+  "img": null
+ },
+ "programming": {
+  "title": "Programming",
+  "paras": [
+   "The arts, culture, entertainment and culinary scene in a city, including the sub-categories of Shopping, Culture, Restaurants, and Nightlife."
+  ],
+  "img": null
+ },
+ "people": {
+  "title": "People",
+  "paras": [
+   "The immigration rate and diversity of a city, including the sub-categories of Foreign Born and Educational Attainment."
+  ],
+  "img": null
+ },
+ "prosperity": {
+  "title": "Prosperity",
+  "paras": [
+   "A city’s employment and corporate head offices, including the sub-categories of Fortune 500 Companies and Household Income as well as Employment Rate and Income Equality for the 2021 America’s Best Cities rankings.",
+   "A city's online presence and how widely its story is shared, including the sub-categories of Google Searches, Tripadvisor Reviews, Instagram Hashtags and Facebook Check-ins."
+  ],
+  "img": null
+ },
+ "promotion": {
+  "title": "Promotion",
+  "paras": [
+   "A city's online presence and how widely its story is shared, including the sub-categories of Google Searches, Tripadvisor Reviews, Instagram Hashtags and Facebook Check-ins."
+  ],
+  "img": null
+ }
+}
